@@ -1,0 +1,15 @@
+THREATLENS MODEL EVALUATION
+Method: Leave-one-out cross-validation
+Records: 50
+Accuracy: 50.00%
+
+Per-category metrics:
+account_compromise: precision=0.67, recall=0.50, F1=0.57
+ambiguous: precision=0.18, recall=0.40, F1=0.25
+benign: precision=0.50, recall=0.33, F1=0.40
+data_exposure: precision=0.67, recall=0.33, F1=0.44
+malware_alert: precision=0.83, recall=0.62, F1=0.71
+network_anomaly: precision=0.50, recall=0.14, F1=0.22
+phishing: precision=0.50, recall=0.90, F1=0.64
+
+Macro F1: 0.46
