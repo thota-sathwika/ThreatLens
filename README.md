@@ -412,7 +412,9 @@ ThreatLens is an experimental cybersecurity incident-analysis project.
 
 - **GitHub Repository:** https://github.com/thota-sathwika/ThreatLens
 - **Live Application:** https://thota-sathwika-threatlens-ai.streamlit.app/
-- **Dataset:** `dataset/threatlens.jsonl`
+- **Kaggle Dataset:** https://www.kaggle.com/datasets/thotasathwika57/threatlens-cybersecurity-incident-dataset
+- **Hugging Face Model:** https://huggingface.co/Thotasathwika/ThreatLens-Cybersecurity-Classifier
+- **Dataset File:** `dataset/threatlens.jsonl`
 - **Trained Model:** `models/threatlens_nb.json`
 - **Evaluation Report:** `evaluation/results.txt`
 
