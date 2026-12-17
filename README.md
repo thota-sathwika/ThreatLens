@@ -411,10 +411,10 @@ ThreatLens is an experimental cybersecurity incident-analysis project.
 ## Project Links
 
 - **GitHub Repository:** https://github.com/thota-sathwika/ThreatLens
-- **Live Application:** Add your Streamlit deployment URL after deployment.
-- **Project Demo:** Add your demonstration video link.
+- **Live Application:** https://thota-sathwika-threatlens-ai.streamlit.app/
 - **Dataset:** `dataset/threatlens.jsonl`
-- **Model Evaluation:** `evaluation/results.txt`
+- **Trained Model:** `models/threatlens_nb.json`
+- **Evaluation Report:** `evaluation/results.txt`
 
 ## Author
 
